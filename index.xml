@@ -65,10 +65,11 @@
     </reapack>
   </category>
   <category name="Nube Sampler">
-    <reapack name="nube_sampler.jsfx" type="effect" desc="Nube Sampler - Sampler, multi-sample zones, MPC-style chops, one-shot, time-stretch, tempo sync">
+    <reapack name="nube_sampler.jsfx" type="effect" desc="Nube Sampler - Sampler, sample browser, multi-sample zones, 16-pad drum kit, MPC-style chops, one-shot, time-stretch, tempo sync">
       <metadata><link rel="website">https://github.com/KevinMeneses/nube-sampler</link></metadata>
-      <version name="1.2.0" author="Kev Meneses" time="2026-11-18T12:08:00Z">
-        <source>https://github.com/KevinMeneses/nube-sampler/raw/06b537f34ec5b0971e11000a87c627c9dc6d0e45/nube_sampler.jsfx</source>
+      <version name="1.3.0" author="Kev Meneses" time="2026-12-03T16:08:17Z">
+        <source>https://github.com/KevinMeneses/nube-sampler/raw/16c0dd2fc72f3a0903921139167b606de78fa690/nube_sampler.jsfx</source>
+        <source type="script" main="main">https://github.com/KevinMeneses/nube-sampler/raw/16c0dd2fc72f3a0903921139167b606de78fa690/Nube%20Sampler%20-%20ayudante.lua</source>
       </version>
     </reapack>
   </category>
