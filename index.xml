@@ -76,9 +76,9 @@
   <category name="Nube Tune">
     <reapack name="nube_tune.jsfx" type="effect" desc="Nube Tune - Pitch correction (auto-tune), scales, formants, MIDI">
       <metadata><link rel="website">https://github.com/KevinMeneses/nube-tune</link></metadata>
-      <version name="1.2.0" author="Kev Meneses" time="2026-11-18T12:08:00Z">
-        <source>https://github.com/KevinMeneses/nube-tune/raw/103004bc930c67e3a91d9c2ebcd06a6c02a8528a/nube_tune.jsfx</source>
-        <source type="script" main="main">https://github.com/KevinMeneses/nube-tune/raw/103004bc930c67e3a91d9c2ebcd06a6c02a8528a/Nube%20Tune%20-%20ayudante.lua</source>
+      <version name="1.2.1" author="Kev Meneses" time="2026-12-03T17:34:32Z">
+        <source>https://github.com/KevinMeneses/nube-tune/raw/8ff7ea4d502274bbc21d7401f488c5bbdbdc67c7/nube_tune.jsfx</source>
+        <source type="script" main="main">https://github.com/KevinMeneses/nube-tune/raw/8ff7ea4d502274bbc21d7401f488c5bbdbdc67c7/Nube%20Tune%20-%20ayudante.lua</source>
       </version>
     </reapack>
   </category>
