@@ -107,10 +107,10 @@
     </reapack>
   </category>
   <category name="Nube Satura">
-    <reapack name="nube_satura.jsfx" type="effect" desc="Nube Satura - Saturation (tape, tube, hard) with oversampling, parallel sub harmonics, lo-fi radio">
+    <reapack name="nube_satura.jsfx" type="effect" desc="Nube Satura - Multiband saturation (1-4 bands): tape, tube, hard, overdrive, fuzz, foldback, sub harmonics, oversampling">
       <metadata><link rel="website">https://github.com/KevinMeneses/nube-satura</link></metadata>
-      <version name="1.0.0" author="Kev Meneses" time="2026-11-19T22:09:40Z">
-        <source>https://github.com/KevinMeneses/nube-satura/raw/73b045946feed1891364ee4368d09d9102f06aa3/nube_satura.jsfx</source>
+      <version name="2.0.0" author="Kev Meneses" time="2026-12-04T15:01:03Z">
+        <source>https://github.com/KevinMeneses/nube-satura/raw/8aad46c98dd18d4a9566f9ab20deefded86e732d/nube_satura.jsfx</source>
       </version>
     </reapack>
   </category>

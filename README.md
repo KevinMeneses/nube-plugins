@@ -20,7 +20,7 @@ corrector, a full mixing and mastering chain and a master meter. Built with [Cla
 | [Nube Width](https://github.com/KevinMeneses/nube-width) | Mono-safe stereo width (M/S): synthetic side, mono bass, a pocket for the vocal, correlation meter |
 | [Nube Duck](https://github.com/KevinMeneses/nube-duck) | Sidechain dynamic EQ: the beat makes room for the vocal only where they collide |
 | [Nube Clip](https://github.com/KevinMeneses/nube-clip) | Soft clipper before the limiter: ceiling, knee, 4x oversampling, bass-only mode, phase rotation |
-| [Nube Satura](https://github.com/KevinMeneses/nube-satura) | Saturation (tape, tube, hard) with oversampling, parallel sub harmonics, old radio / lo-fi |
+| [Nube Satura](https://github.com/KevinMeneses/nube-satura) | Multiband saturation (1 to 4 bands): tape, tube, hard, overdrive, fuzz, foldback; sub harmonics, 4x/8x oversampling |
 | [Nube Transient](https://github.com/KevinMeneses/nube-transient) | Transient shaper: attack and sustain +/-, level-independent, lookahead, per band |
 | [Nube Meter](https://github.com/KevinMeneses/nube-meter) | Master meter: LUFS, true peak, PLR, stereo image, bands vs a reference track, limiting warnings |
 
