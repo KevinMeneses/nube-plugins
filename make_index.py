@@ -12,7 +12,7 @@ P = [("NubeEQ", "nube-eq", "Parametric EQ, 16 bands, M/S, dynamic"), ("NubeComp"
      ("NubeWidth", "nube-width", "Mono-safe M/S stereo width, synthetic side, mono bass, vocal pocket"),
      ("NubeDuck", "nube-duck", "Sidechain dynamic EQ, the beat ducks under the vocal"),
      ("NubeClip", "nube-clip", "Soft clipper before the limiter, ceiling, knee, 4x oversampling, bass-only mode"),
-     ("NubeSatura", "nube-satura", "Saturation (tape, tube, hard) with oversampling, parallel sub harmonics, lo-fi radio"),
+     ("NubeSatura", "nube-satura", "Multiband saturation (1-4 bands): tape, tube, hard, overdrive, fuzz, foldback, sub harmonics, oversampling"),
      ("NubeTransient", "nube-transient", "Transient shaper, attack and sustain +/-, level-independent, lookahead, per band"),
      ("NubeMeter", "nube-meter", "Master meter, LUFS, true peak, PLR, stereo, bands vs reference")]
 # scripts extra que van en el mismo paquete (ReaPack los instala en Scripts y los registra como acción)
