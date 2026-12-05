@@ -11,6 +11,7 @@ P = [("NubeEQ", "nube-eq", "Parametric EQ, 16 bands, M/S, dynamic"), ("NubeComp"
      ("NubeTune", "nube-tune", "Pitch correction (auto-tune), scales, formants, MIDI"),
      ("NubeWidth", "nube-width", "Mono-safe M/S stereo width, synthetic side, mono bass, vocal pocket"),
      ("NubeDuck", "nube-duck", "Sidechain dynamic EQ, the beat ducks under the vocal"),
+     ("NubeResonance", "nube-resonance", "Dynamic resonance suppressor: finds and tames harsh, ringing frequencies automatically"),
      ("NubeClip", "nube-clip", "Soft clipper before the limiter, ceiling, knee, 4x oversampling, bass-only mode"),
      ("NubeSatura", "nube-satura", "Multiband saturation (1-4 bands): tape, tube, hard, overdrive, fuzz, foldback, sub harmonics, oversampling"),
      ("NubeTransient", "nube-transient", "Transient shaper, attack and sustain +/-, level-independent, lookahead, per band"),
