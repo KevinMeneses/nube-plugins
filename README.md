@@ -1,6 +1,6 @@
 # Nube plugins
 
-Sixteen free audio plugins for [REAPER](https://www.reaper.fm) (JSFX, macOS / Windows / Linux): a synthesizer, a sampler, a pitch
+Seventeen free audio plugins for [REAPER](https://www.reaper.fm) (JSFX, macOS / Windows / Linux): a synthesizer, a sampler, a pitch
 corrector, a full mixing and mastering chain and a master meter. Built with [Claude Code](https://claude.com/claude-code) for my own songs.
 
 ![Nube plugins](docs/nube_plugins.png)
@@ -19,6 +19,7 @@ corrector, a full mixing and mastering chain and a master meter. Built with [Cla
 | [Nube Tune](https://github.com/KevinMeneses/nube-tune) | Pitch correction (auto-tune): key + 12 scales or custom notes, retune speed from robot to natural, humanize, flex-tune, formant-preserving PSOLA, MIDI target notes, key detection, note editor (draw notes like ReaTune manual / Melodyne, click to move playback) |
 | [Nube Width](https://github.com/KevinMeneses/nube-width) | Mono-safe stereo width (M/S): synthetic side, mono bass, a pocket for the vocal, correlation meter |
 | [Nube Duck](https://github.com/KevinMeneses/nube-duck) | Sidechain dynamic EQ: the beat makes room for the vocal only where they collide |
+| [Nube Resonance](https://github.com/KevinMeneses/nube-resonance) | Dynamic resonance suppressor: finds harsh, ringing frequencies (vocal harshness, whistling pads, snare ring, booming 808 notes) and turns them down only while they stick out; M/S, delta listen, low-latency mode |
 | [Nube Clip](https://github.com/KevinMeneses/nube-clip) | Soft clipper before the limiter: ceiling, knee, 4x oversampling, bass-only mode, phase rotation |
 | [Nube Satura](https://github.com/KevinMeneses/nube-satura) | Multiband saturation (1 to 4 bands): tape, tube, hard, overdrive, fuzz, foldback; sub harmonics, 4x/8x oversampling |
 | [Nube Transient](https://github.com/KevinMeneses/nube-transient) | Transient shaper: attack and sustain +/-, level-independent, lookahead, per band |
@@ -42,7 +43,7 @@ feature is checked by rendering test cases inside REAPER and comparing them with
 bilinear transform, tuning to ±0.01 Hz, envelope times, FM sidebands against Bessel functions, echo positions to the
 sample, reverb RT60, loudness against BS.1770, gate hysteresis on a slow ramp, pitch correction to ±0.1 cent and formants by LPC,
 mono compatibility of the stereo widener, clipper curves with 4x oversampling and transient shaping that doesn't depend on level.
-About 860 renders and 1,000+ automated checks across the sixteen, plus mouse-driven UI tests. Each repo has its tests
+About 900 renders and 1,000+ automated checks across the seventeen, plus mouse-driven UI tests. Each repo has its tests
 under `tests/`.
 
 ## License
@@ -53,7 +54,7 @@ GPL-3.0-or-later. `make_index.py` regenerates `index.xml` from the plugin repos 
 
 ## Español
 
-Dieciséis plugins gratis para REAPER: un sintetizador, un sampler, un afinador automático (autotune) y una cadena de mezcla completa (gate, EQ, compresor, reverb, delay,
-de-esser, ancho estéreo, EQ dinámico, saturador, transient shaper, clipper y limitador) y un medidor de master, hechos con Claude Code para mis canciones. Se instalan con ReaPack pegando la URL de arriba en
+Diecisiete plugins gratis para REAPER: un sintetizador, un sampler, un afinador automático (autotune) y una cadena de mezcla completa (gate, EQ, compresor, reverb, delay,
+de-esser, ancho estéreo, EQ dinámico, estabilizador de resonancias, saturador, transient shaper, clipper y limitador) y un medidor de master, hechos con Claude Code para mis canciones. Se instalan con ReaPack pegando la URL de arriba en
 **Extensions → ReaPack → Import repositories…**. Cada plugin se verifica renderizando casos de prueba dentro de REAPER
 y comparándolos con la teoría.

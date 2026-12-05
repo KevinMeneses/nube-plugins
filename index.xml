@@ -98,6 +98,14 @@
       </version>
     </reapack>
   </category>
+  <category name="Nube Resonance">
+    <reapack name="nube_resonance.jsfx" type="effect" desc="Nube Resonance - Dynamic resonance suppressor: finds and tames harsh, ringing frequencies automatically">
+      <metadata><link rel="website">https://github.com/KevinMeneses/nube-resonance</link></metadata>
+      <version name="1.0.0" author="Kev Meneses" time="2026-12-05T05:36:38Z">
+        <source>https://github.com/KevinMeneses/nube-resonance/raw/3328ff4579bdcb0ea0aa885fe99ec12515cec0fc/nube_resonance.jsfx</source>
+      </version>
+    </reapack>
+  </category>
   <category name="Nube Clip">
     <reapack name="nube_clip.jsfx" type="effect" desc="Nube Clip - Soft clipper before the limiter, ceiling, knee, 4x oversampling, bass-only mode">
       <metadata><link rel="website">https://github.com/KevinMeneses/nube-clip</link></metadata>
