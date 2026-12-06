@@ -1,7 +1,7 @@
 # Nube plugins
 
-Seventeen free audio plugins for [REAPER](https://www.reaper.fm) (JSFX, macOS / Windows / Linux): a synthesizer, a sampler, a pitch
-corrector, a full mixing and mastering chain and a master meter. Built with [Claude Code](https://claude.com/claude-code) for my own songs.
+Eighteen free audio plugins for [REAPER](https://www.reaper.fm) (JSFX, macOS / Windows / Linux): a synthesizer, a sampler, a pitch
+corrector, a full mixing and mastering chain, a master meter and a frequency-clash analyzer. Built with [Claude Code](https://claude.com/claude-code) for my own songs.
 
 ![Nube plugins](docs/nube_plugins.png)
 
@@ -24,6 +24,7 @@ corrector, a full mixing and mastering chain and a master meter. Built with [Cla
 | [Nube Satura](https://github.com/KevinMeneses/nube-satura) | Multiband saturation (1 to 4 bands): tape, tube, hard, overdrive, fuzz, foldback; sub harmonics, 4x/8x oversampling |
 | [Nube Transient](https://github.com/KevinMeneses/nube-transient) | Transient shaper: attack and sustain +/-, level-independent, lookahead, per band |
 | [Nube Meter](https://github.com/KevinMeneses/nube-meter) | Master meter: LUFS, true peak, PLR, stereo image, bands vs a reference track, limiting warnings |
+| [Nube Clash](https://github.com/KevinMeneses/nube-clash) | Frequency-clash analyzer: where the mix is crowded (mud, harshness, low end, resonances, wide bass) and, with the included action, which tracks clash, how often and what to try |
 
 ## Install
 
@@ -43,7 +44,7 @@ feature is checked by rendering test cases inside REAPER and comparing them with
 bilinear transform, tuning to ±0.01 Hz, envelope times, FM sidebands against Bessel functions, echo positions to the
 sample, reverb RT60, loudness against BS.1770, gate hysteresis on a slow ramp, pitch correction to ±0.1 cent and formants by LPC,
 mono compatibility of the stereo widener, clipper curves with 4x oversampling and transient shaping that doesn't depend on level.
-About 900 renders and 1,000+ automated checks across the seventeen, plus mouse-driven UI tests. Each repo has its tests
+About 900 renders and 1,000+ automated checks across the eighteen, plus mouse-driven UI tests. Each repo has its tests
 under `tests/`.
 
 ## License
@@ -54,7 +55,7 @@ GPL-3.0-or-later. `make_index.py` regenerates `index.xml` from the plugin repos 
 
 ## Español
 
-Diecisiete plugins gratis para REAPER: un sintetizador, un sampler, un afinador automático (autotune) y una cadena de mezcla completa (gate, EQ, compresor, reverb, delay,
-de-esser, ancho estéreo, EQ dinámico, estabilizador de resonancias, saturador, transient shaper, clipper y limitador) y un medidor de master, hechos con Claude Code para mis canciones. Se instalan con ReaPack pegando la URL de arriba en
+Dieciocho plugins gratis para REAPER: un sintetizador, un sampler, un afinador automático (autotune) y una cadena de mezcla completa (gate, EQ, compresor, reverb, delay,
+de-esser, ancho estéreo, EQ dinámico, estabilizador de resonancias, saturador, transient shaper, clipper y limitador) un medidor de master y un analizador de choques de frecuencias (qué pistas se pisan), hechos con Claude Code para mis canciones. Se instalan con ReaPack pegando la URL de arriba en
 **Extensions → ReaPack → Import repositories…**. Cada plugin se verifica renderizando casos de prueba dentro de REAPER
 y comparándolos con la teoría.

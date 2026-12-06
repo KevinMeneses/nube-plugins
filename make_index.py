@@ -15,9 +15,10 @@ P = [("NubeEQ", "nube-eq", "Parametric EQ, 16 bands, M/S, dynamic"), ("NubeComp"
      ("NubeClip", "nube-clip", "Soft clipper before the limiter, ceiling, knee, 4x oversampling, bass-only mode"),
      ("NubeSatura", "nube-satura", "Multiband saturation (1-4 bands): tape, tube, hard, overdrive, fuzz, foldback, sub harmonics, oversampling"),
      ("NubeTransient", "nube-transient", "Transient shaper, attack and sustain +/-, level-independent, lookahead, per band"),
-     ("NubeMeter", "nube-meter", "Master meter, LUFS, true peak, PLR, stereo, bands vs reference")]
+     ("NubeMeter", "nube-meter", "Master meter, LUFS, true peak, PLR, stereo, bands vs reference"),
+     ("NubeClash", "nube-clash", "Frequency-clash analyzer: where the mix is crowded and which tracks clash (action included)")]
 # scripts extra que van en el mismo paquete (ReaPack los instala en Scripts y los registra como acción)
-EXTRA = {"NubeTune": ["Nube Tune - ayudante.lua"], "NubeSampler": ["Nube Sampler - ayudante.lua"]}
+EXTRA = {"NubeTune": ["Nube Tune - ayudante.lua"], "NubeSampler": ["Nube Sampler - ayudante.lua"], "NubeClash": ["Nube Clash - Quien.lua"]}
 now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 # las entradas que no cambiaron de fuente conservan su fecha (el diff muestra solo lo nuevo)
 _old = (pathlib.Path(__file__).parent / "index.xml")
