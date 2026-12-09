@@ -39,7 +39,8 @@ https://github.com/KevinMeneses/nube-plugins/raw/main/index.xml
 
 Then **Extensions → ReaPack → Browse packages**, search "Nube" and install. They show up as **JS: Nube …** in the FX
 browser. The interfaces are in Spanish; hover any control to see what it does. Nube Teclado is an action (find it in
-the action list and give it a shortcut) and needs js_ReaScriptAPI, from the ReaTeam Extensions repository in ReaPack.
+the action list and give it a shortcut) and needs js_ReaScriptAPI: if it's missing, the first time you turn it on it opens ReaPack on it (or downloads
+it) and asks you to restart REAPER.
 
 ## How they were made
 
@@ -60,6 +61,6 @@ GPL-3.0-or-later. `make_index.py` regenerates `index.xml` from the plugin repos 
 ## Español
 
 Diecinueve plugins gratis para REAPER: un sintetizador, un sampler, un afinador automático (autotune) y una cadena de mezcla completa (gate, EQ, compresor, reverb, delay,
-de-esser, ancho estéreo, EQ dinámico, estabilizador de resonancias, saturador, transient shaper, clipper y limitador) un medidor de master, un analizador de choques de frecuencias (qué pistas se pisan) y un efecto lo-fi / radio vieja (teléfono, cassette, vinilo, frenar cinta), hechos con Claude Code para mis canciones. Además, **Nube Teclado**: una acción para tocar el track seleccionado con el teclado de la computadora, sin la ventana del teclado virtual (necesita la extensión js_ReaScriptAPI, que también está en ReaPack). Se instalan con ReaPack pegando la URL de arriba en
+de-esser, ancho estéreo, EQ dinámico, estabilizador de resonancias, saturador, transient shaper, clipper y limitador) un medidor de master, un analizador de choques de frecuencias (qué pistas se pisan) y un efecto lo-fi / radio vieja (teléfono, cassette, vinilo, frenar cinta), hechos con Claude Code para mis canciones. Además, **Nube Teclado**: una acción para tocar el track seleccionado con el teclado de la computadora, sin la ventana del teclado virtual (necesita la extensión js_ReaScriptAPI; si falta, la primera vez que lo prendes la consigue y pide reiniciar REAPER). Se instalan con ReaPack pegando la URL de arriba en
 **Extensions → ReaPack → Import repositories…**. Cada plugin se verifica renderizando casos de prueba dentro de REAPER
 y comparándolos con la teoría.
