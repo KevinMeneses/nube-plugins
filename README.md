@@ -1,7 +1,8 @@
 # Nube plugins
 
 Nineteen free audio plugins for [REAPER](https://www.reaper.fm) (JSFX, macOS / Windows / Linux): a synthesizer, a sampler, a pitch
-corrector, a full mixing and mastering chain, a master meter, a frequency-clash analyzer and a lo-fi / old-radio effect. Built with [Claude Code](https://claude.com/claude-code) for my own songs.
+corrector, a full mixing and mastering chain, a master meter, a frequency-clash analyzer and a lo-fi / old-radio effect, plus Nube Teclado, an action to play the selected track
+from the computer keyboard. Built with [Claude Code](https://claude.com/claude-code) for my own songs.
 
 ![Nube plugins](docs/nube_plugins.png)
 
@@ -26,6 +27,7 @@ corrector, a full mixing and mastering chain, a master meter, a frequency-clash 
 | [Nube Meter](https://github.com/KevinMeneses/nube-meter) | Master meter: LUFS, true peak, PLR, stereo image, bands vs a reference track, limiting warnings |
 | [Nube Clash](https://github.com/KevinMeneses/nube-clash) | Frequency-clash analyzer: where the mix is crowded (mud, harshness, low end, resonances, wide bass) and, with the included action, which tracks clash, how often and what to try |
 | [Nube Lofi](https://github.com/KevinMeneses/nube-lofi) | Lo-fi / old radio: telephone, cassette, vinyl and old samplers in one chain (band-pass with nasal bump, saturation, bits, sample-rate reduction, static, flutter and slow wow, vinyl crackle), an Amount knob to drift into the radio, and an automatable tape stop |
+| [Nube Teclado](https://github.com/KevinMeneses/nube-teclado) | Action (ReaScript, not a JSFX): play the selected track's instrument with the computer keyboard, no Virtual MIDI Keyboard window; one shortcut turns it on and off and gives the track back as it was. Needs [js_ReaScriptAPI](https://forum.cockos.com/showthread.php?t=212174) |
 
 ## Install
 
@@ -36,7 +38,8 @@ https://github.com/KevinMeneses/nube-plugins/raw/main/index.xml
 ```
 
 Then **Extensions → ReaPack → Browse packages**, search "Nube" and install. They show up as **JS: Nube …** in the FX
-browser. The interfaces are in Spanish; hover any control to see what it does.
+browser. The interfaces are in Spanish; hover any control to see what it does. Nube Teclado is an action (find it in
+the action list and give it a shortcut) and needs js_ReaScriptAPI, from the ReaTeam Extensions repository in ReaPack.
 
 ## How they were made
 
@@ -57,6 +60,6 @@ GPL-3.0-or-later. `make_index.py` regenerates `index.xml` from the plugin repos 
 ## Español
 
 Diecinueve plugins gratis para REAPER: un sintetizador, un sampler, un afinador automático (autotune) y una cadena de mezcla completa (gate, EQ, compresor, reverb, delay,
-de-esser, ancho estéreo, EQ dinámico, estabilizador de resonancias, saturador, transient shaper, clipper y limitador) un medidor de master, un analizador de choques de frecuencias (qué pistas se pisan) y un efecto lo-fi / radio vieja (teléfono, cassette, vinilo, frenar cinta), hechos con Claude Code para mis canciones. Se instalan con ReaPack pegando la URL de arriba en
+de-esser, ancho estéreo, EQ dinámico, estabilizador de resonancias, saturador, transient shaper, clipper y limitador) un medidor de master, un analizador de choques de frecuencias (qué pistas se pisan) y un efecto lo-fi / radio vieja (teléfono, cassette, vinilo, frenar cinta), hechos con Claude Code para mis canciones. Además, **Nube Teclado**: una acción para tocar el track seleccionado con el teclado de la computadora, sin la ventana del teclado virtual (necesita la extensión js_ReaScriptAPI, que también está en ReaPack). Se instalan con ReaPack pegando la URL de arriba en
 **Extensions → ReaPack → Import repositories…**. Cada plugin se verifica renderizando casos de prueba dentro de REAPER
 y comparándolos con la teoría.

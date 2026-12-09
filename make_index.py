@@ -40,6 +40,22 @@ for d, repo, desc in P:
       </version>
     </reapack>
   </category>''')
+# acciones sueltas (sin JSFX): repo, archivo y descripcion; la version sale de "-- @version" del script
+S = [("NubeTeclado", "nube-teclado", "Nube Teclado.lua",
+      "Play the selected track with the computer keyboard, no Virtual MIDI Keyboard window (needs js_ReaScriptAPI)")]
+for d, repo, fname, desc in S:
+    sha = subprocess.check_output(["git", "-C", str(M / d), "rev-parse", "HEAD"], text=True).strip()
+    ver = re.search(r"^-- @version (\S+)", (M / d / fname).read_text(), re.M).group(1)
+    src = f"https://github.com/KevinMeneses/{repo}/raw/{sha}/{urllib.parse.quote(fname)}"
+    name = "Nube " + d[4:]
+    cats.append(f'''  <category name="{name}">
+    <reapack name="{fname}" type="script" desc="{name} - {desc}">
+      <metadata><link rel="website">https://github.com/KevinMeneses/{repo}</link></metadata>
+      <version name="{ver}" author="Kev Meneses" time="{OLDT.get(src, now)}">
+        <source main="main">{src}</source>
+      </version>
+    </reapack>
+  </category>''')
 (pathlib.Path(__file__).parent / "index.xml").write_text(f'''<?xml version="1.0" encoding="utf-8"?>
 <index version="1" name="Nube plugins">
 {chr(10).join(cats)}
