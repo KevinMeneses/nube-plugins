@@ -147,6 +147,14 @@
       </version>
     </reapack>
   </category>
+  <category name="Nube Lofi">
+    <reapack name="nube_lofi.jsfx" type="effect" desc="Nube Lofi - Lo-fi / old radio: band, saturation, bits, wow and flutter, vinyl crackle, tape stop">
+      <metadata><link rel="website">https://github.com/KevinMeneses/nube-lofi</link></metadata>
+      <version name="1.0.0" author="Kev Meneses" time="2026-12-09T00:04:32Z">
+        <source>https://github.com/KevinMeneses/nube-lofi/raw/efcfd3e6571ab9039b4840a54e978f3bfb65789b/nube_lofi.jsfx</source>
+      </version>
+    </reapack>
+  </category>
   <metadata>
     <link rel="website">https://github.com/KevinMeneses/nube-plugins</link>
   </metadata>
