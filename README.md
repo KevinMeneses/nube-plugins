@@ -1,7 +1,7 @@
 # Nube plugins
 
-Eighteen free audio plugins for [REAPER](https://www.reaper.fm) (JSFX, macOS / Windows / Linux): a synthesizer, a sampler, a pitch
-corrector, a full mixing and mastering chain, a master meter and a frequency-clash analyzer. Built with [Claude Code](https://claude.com/claude-code) for my own songs.
+Nineteen free audio plugins for [REAPER](https://www.reaper.fm) (JSFX, macOS / Windows / Linux): a synthesizer, a sampler, a pitch
+corrector, a full mixing and mastering chain, a master meter, a frequency-clash analyzer and a lo-fi / old-radio effect. Built with [Claude Code](https://claude.com/claude-code) for my own songs.
 
 ![Nube plugins](docs/nube_plugins.png)
 
@@ -25,6 +25,7 @@ corrector, a full mixing and mastering chain, a master meter and a frequency-cla
 | [Nube Transient](https://github.com/KevinMeneses/nube-transient) | Transient shaper: attack and sustain +/-, level-independent, lookahead, per band |
 | [Nube Meter](https://github.com/KevinMeneses/nube-meter) | Master meter: LUFS, true peak, PLR, stereo image, bands vs a reference track, limiting warnings |
 | [Nube Clash](https://github.com/KevinMeneses/nube-clash) | Frequency-clash analyzer: where the mix is crowded (mud, harshness, low end, resonances, wide bass) and, with the included action, which tracks clash, how often and what to try |
+| [Nube Lofi](https://github.com/KevinMeneses/nube-lofi) | Lo-fi / old radio: telephone, cassette, vinyl and old samplers in one chain (band-pass with nasal bump, saturation, bits, sample-rate reduction, static, flutter and slow wow, vinyl crackle), an Amount knob to drift into the radio, and an automatable tape stop |
 
 ## Install
 
@@ -44,7 +45,7 @@ feature is checked by rendering test cases inside REAPER and comparing them with
 bilinear transform, tuning to ±0.01 Hz, envelope times, FM sidebands against Bessel functions, echo positions to the
 sample, reverb RT60, loudness against BS.1770, gate hysteresis on a slow ramp, pitch correction to ±0.1 cent and formants by LPC,
 mono compatibility of the stereo widener, clipper curves with 4x oversampling and transient shaping that doesn't depend on level.
-About 900 renders and 1,000+ automated checks across the eighteen, plus mouse-driven UI tests. Each repo has its tests
+About 900 renders and 1,000+ automated checks across the nineteen, plus mouse-driven UI tests. Each repo has its tests
 under `tests/`.
 
 ## License
@@ -55,7 +56,7 @@ GPL-3.0-or-later. `make_index.py` regenerates `index.xml` from the plugin repos 
 
 ## Español
 
-Dieciocho plugins gratis para REAPER: un sintetizador, un sampler, un afinador automático (autotune) y una cadena de mezcla completa (gate, EQ, compresor, reverb, delay,
-de-esser, ancho estéreo, EQ dinámico, estabilizador de resonancias, saturador, transient shaper, clipper y limitador) un medidor de master y un analizador de choques de frecuencias (qué pistas se pisan), hechos con Claude Code para mis canciones. Se instalan con ReaPack pegando la URL de arriba en
+Diecinueve plugins gratis para REAPER: un sintetizador, un sampler, un afinador automático (autotune) y una cadena de mezcla completa (gate, EQ, compresor, reverb, delay,
+de-esser, ancho estéreo, EQ dinámico, estabilizador de resonancias, saturador, transient shaper, clipper y limitador) un medidor de master, un analizador de choques de frecuencias (qué pistas se pisan) y un efecto lo-fi / radio vieja (teléfono, cassette, vinilo, frenar cinta), hechos con Claude Code para mis canciones. Se instalan con ReaPack pegando la URL de arriba en
 **Extensions → ReaPack → Import repositories…**. Cada plugin se verifica renderizando casos de prueba dentro de REAPER
 y comparándolos con la teoría.
