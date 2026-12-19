@@ -3,7 +3,7 @@ import subprocess, pathlib, re, datetime, os, urllib.parse
 # carpeta con los repos Nube; NUBE_ROOT=~/Music cuando se corre desde un worktree
 M = pathlib.Path(os.environ["NUBE_ROOT"]).expanduser() if os.environ.get("NUBE_ROOT") else pathlib.Path(__file__).resolve().parent.parent
 P = [("NubeEQ", "nube-eq", "Parametric EQ, 16 bands, M/S, dynamic"), ("NubeComp", "nube-comp", "Compressor, 5 styles, sidechain, lookahead"),
-     ("NubeVerb", "nube-verb", "Algorithmic reverb, 16-line FDN, shimmer, freeze"), ("NubeDeEss", "nube-deess", "De-esser, relative detection, split-band"),
+     ("NubeVerb", "nube-verb", "Algorithmic reverb, 16-line FDN, bloom, parallel mode, input EQ, reverb chorus, glue saturation, shimmer, freeze, 105 presets"), ("NubeDeEss", "nube-deess", "De-esser, relative detection, split-band"),
      ("NubeLimit", "nube-limit", "Brickwall limiter, true peak, LUFS meter"), ("NubeDelay", "nube-delay", "Delay, tape / analog / lo-fi, ping-pong, ducking"),
      ("NubeSynth", "nube-synth", "Polyphonic synthesizer, supersaw unison, FM, glide, modulation matrix, hall reverb, ensemble chorus, EQ, 179 presets"),
      ("NubeGate", "nube-gate", "Gate / expander / ducker, transient detection, MIDI trigger"),
