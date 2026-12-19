@@ -17,10 +17,10 @@
     </reapack>
   </category>
   <category name="Nube Verb">
-    <reapack name="nube_verb.jsfx" type="effect" desc="Nube Verb - Algorithmic reverb, 16-line FDN, shimmer, freeze">
+    <reapack name="nube_verb.jsfx" type="effect" desc="Nube Verb - Algorithmic reverb, 16-line FDN, bloom, parallel mode, input EQ, reverb chorus, glue saturation, shimmer, freeze, 105 presets">
       <metadata><link rel="website">https://github.com/KevinMeneses/nube-verb</link></metadata>
-      <version name="1.1.0" author="Kev Meneses" time="2026-11-18T12:08:00Z">
-        <source>https://github.com/KevinMeneses/nube-verb/raw/e5aeee21f19cda1639b0bbd017a58d3dfb52b10e/nube_verb.jsfx</source>
+      <version name="1.2.0" author="Kev Meneses" time="2026-12-19T04:20:00Z">
+        <source>https://github.com/KevinMeneses/nube-verb/raw/de75a8a85cc8e6024876e429b9b445c8c2b5385d/nube_verb.jsfx</source>
       </version>
     </reapack>
   </category>
