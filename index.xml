@@ -3,8 +3,8 @@
   <category name="Nube EQ">
     <reapack name="nube_eq.jsfx" type="effect" desc="Nube EQ - Parametric EQ, 16 bands, M/S, dynamic">
       <metadata><link rel="website">https://github.com/KevinMeneses/nube-eq</link></metadata>
-      <version name="1.2.0" author="Kev Meneses" time="2026-12-22T00:03:57Z">
-        <source>https://github.com/KevinMeneses/nube-eq/raw/14afa3bac05b4bbb946f65b260592366575c524a/nube_eq.jsfx</source>
+      <version name="1.3.0" author="Kev Meneses" time="2026-12-23T00:05:17Z">
+        <source>https://github.com/KevinMeneses/nube-eq/raw/1e1b73d6ef4fa1b744bf32c0dcbe6e951a1fe7d9/nube_eq.jsfx</source>
       </version>
     </reapack>
   </category>
