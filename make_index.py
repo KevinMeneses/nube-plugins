@@ -4,7 +4,7 @@ import subprocess, pathlib, re, datetime, os, urllib.parse
 M = pathlib.Path(os.environ["NUBE_ROOT"]).expanduser() if os.environ.get("NUBE_ROOT") else pathlib.Path(__file__).resolve().parent.parent
 P = [("NubeEQ", "nube-eq", "Parametric EQ, 16 bands, M/S, dynamic"), ("NubeComp", "nube-comp", "Compressor, 5 styles, sidechain, lookahead"),
      ("NubeVerb", "nube-verb", "Algorithmic reverb, 16-line FDN, bloom, parallel mode, input EQ, reverb chorus, glue saturation, shimmer, freeze, 105 presets"), ("NubeDeEss", "nube-deess", "De-esser, relative detection, split-band"),
-     ("NubeLimit", "nube-limit", "Brickwall limiter, true peak, LUFS meter"), ("NubeDelay", "nube-delay", "Delay, tape / analog / lo-fi, ping-pong, ducking"),
+     ("NubeLimit", "nube-limit", "Brickwall limiter, true peak, LUFS meter"), ("NubeDelay", "nube-delay", "Delay, tape / analog / lo-fi / diffuse, ping-pong, reverse, pitch shift in the feedback loop, sides-only echoes, parallel mode, ducking, 49 presets"),
      ("NubeSynth", "nube-synth", "Polyphonic synthesizer, supersaw unison, FM, glide, modulation matrix, hall reverb, ensemble chorus, EQ, 179 presets"),
      ("NubeGate", "nube-gate", "Gate / expander / ducker, transient detection, MIDI trigger"),
      ("NubeSampler", "nube-sampler", "Sampler, sample browser, multi-sample zones, 16-pad drum kit, MPC-style chops, one-shot, time-stretch, tempo sync"),
