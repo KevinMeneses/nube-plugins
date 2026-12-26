@@ -41,10 +41,10 @@
     </reapack>
   </category>
   <category name="Nube Delay">
-    <reapack name="nube_delay.jsfx" type="effect" desc="Nube Delay - Delay, tape / analog / lo-fi, ping-pong, ducking">
+    <reapack name="nube_delay.jsfx" type="effect" desc="Nube Delay - Delay, tape / analog / lo-fi / diffuse, ping-pong, reverse, pitch shift in the feedback loop, sides-only echoes, parallel mode, ducking, 49 presets">
       <metadata><link rel="website">https://github.com/KevinMeneses/nube-delay</link></metadata>
-      <version name="1.1.0" author="Kev Meneses" time="2026-11-18T12:08:00Z">
-        <source>https://github.com/KevinMeneses/nube-delay/raw/95ee3a39f3e1ef0596213f2439e33a87945a7fad/nube_delay.jsfx</source>
+      <version name="1.2.0" author="Kev Meneses" time="2026-12-26T19:22:03Z">
+        <source>https://github.com/KevinMeneses/nube-delay/raw/1a4e151fe5d411d495fcdbb89154f393b0673cdf/nube_delay.jsfx</source>
       </version>
     </reapack>
   </category>

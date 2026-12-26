@@ -12,7 +12,7 @@ from the computer keyboard. Built with [Claude Code](https://claude.com/claude-c
 | [Nube EQ](https://github.com/KevinMeneses/nube-eq) | 16-band parametric EQ with M/S, dynamic bands, sidechain and analyzer |
 | [Nube Comp](https://github.com/KevinMeneses/nube-comp) | Compressor with 5 styles, saturation, M/S, sidechain and lookahead |
 | [Nube Verb](https://github.com/KevinMeneses/nube-verb) | Algorithmic reverb (16-line FDN), 6 spaces, bloom, parallel mode, input EQ, reverb chorus, glue saturation, ducking, shimmer, freeze, 105 presets with 18 short reverbs for depth and width |
-| [Nube Delay](https://github.com/KevinMeneses/nube-delay) | Delay: digital, tape, analog, lo-fi, diffuse; tempo sync, ping-pong, ducking |
+| [Nube Delay](https://github.com/KevinMeneses/nube-delay) | Delay: digital, tape, analog, lo-fi, diffuse; tempo sync (own note value per side), ping-pong, reverse echoes, pitch shift in the feedback loop, sides-only echoes, parallel mode, ducking, freeze, 49 presets |
 | [Nube De-Ess](https://github.com/KevinMeneses/nube-deess) | De-esser with relative detection and phase-aligned split band |
 | [Nube Limit](https://github.com/KevinMeneses/nube-limit) | Brickwall limiter with 4x true peak and a BS.1770 LUFS meter |
 | [Nube Gate](https://github.com/KevinMeneses/nube-gate) | Gate / expander / ducker with hysteresis, transient detection, sidechain and MIDI trigger |
