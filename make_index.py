@@ -13,7 +13,7 @@ P = [("NubeEQ", "nube-eq", "Parametric EQ, 16 bands, M/S, dynamic"), ("NubeComp"
      ("NubeDuck", "nube-duck", "Sidechain dynamic EQ, the beat ducks under the vocal"),
      ("NubeResonance", "nube-resonance", "Dynamic resonance suppressor: finds and tames harsh, ringing frequencies automatically"),
      ("NubeClip", "nube-clip", "Soft clipper before the limiter, ceiling, knee, 4x oversampling, bass-only mode"),
-     ("NubeSatura", "nube-satura", "Multiband saturation (1-4 bands): tape, tube, hard, overdrive, fuzz, foldback, sub harmonics, oversampling"),
+     ("NubeSatura", "nube-satura", "Multiband saturation (1-4 bands), mid/side with separate settings per band: tape, tube, hard, overdrive, fuzz, foldback, sub harmonics, oversampling, 27 presets"),
      ("NubeTransient", "nube-transient", "Transient shaper, attack and sustain +/-, level-independent, lookahead, per band"),
      ("NubeMeter", "nube-meter", "Master meter, LUFS, true peak, PLR, stereo, bands vs reference"),
      ("NubeClash", "nube-clash", "Frequency-clash analyzer: where the mix is crowded and which tracks clash (action included)"),
