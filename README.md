@@ -9,7 +9,7 @@ from the computer keyboard. Built with [Claude Code](https://claude.com/claude-c
 | Plugin | What it is |
 |---|---|
 | [Nube Synth](https://github.com/KevinMeneses/nube-synth) | Polyphonic synth: 2 anti-aliased oscillators with 7-voice unison (supersaw), sub, noise, FM, filter, 3 envelopes, 2 LFOs, modulation matrix, glide (808 slides), live pitch and mod wheels (mod wheel position saved with the project), FX (hall reverb, ensemble chorus, delay, EQ), a 179-preset library |
-| [Nube EQ](https://github.com/KevinMeneses/nube-eq) | 16-band parametric EQ with M/S, dynamic bands, sidechain and analyzer |
+| [Nube EQ](https://github.com/KevinMeneses/nube-eq) | 16-band parametric EQ with 6–48 dB/oct cuts and shelves, M/S, dynamic bands, sidechain and analyzer |
 | [Nube Comp](https://github.com/KevinMeneses/nube-comp) | Compressor with 5 styles, saturation, M/S, sidechain and lookahead |
 | [Nube Verb](https://github.com/KevinMeneses/nube-verb) | Algorithmic reverb (16-line FDN), 6 spaces, bloom, parallel mode, input EQ, reverb chorus, glue saturation, ducking, shimmer, freeze, 105 presets with 18 short reverbs for depth and width |
 | [Nube Delay](https://github.com/KevinMeneses/nube-delay) | Delay: digital, tape, analog, lo-fi, diffuse; tempo sync (own note value per side), ping-pong, reverse echoes, pitch shift in the feedback loop, sides-only echoes, parallel mode, ducking, freeze, 49 presets |
