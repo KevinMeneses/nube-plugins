@@ -155,6 +155,14 @@
       </version>
     </reapack>
   </category>
+  <category name="Nube Fase">
+    <reapack name="nube_fase.jsfx" type="effect" desc="Nube Fase - Phase rotation with all-pass points: before / after peaks, map and search of the best rotation, phase against another track, mono loss">
+      <metadata><link rel="website">https://github.com/KevinMeneses/nube-fase</link></metadata>
+      <version name="1.0.0" author="Kev Meneses" time="2026-12-31T22:32:54Z">
+        <source>https://github.com/KevinMeneses/nube-fase/raw/e5da31af3899d370bb2c53a18f73a02249b7df1d/nube_fase.jsfx</source>
+      </version>
+    </reapack>
+  </category>
   <category name="Nube Teclado">
     <reapack name="Nube Teclado.lua" type="script" desc="Nube Teclado - Play the selected track with the computer keyboard, no Virtual MIDI Keyboard window (needs js_ReaScriptAPI)">
       <metadata><link rel="website">https://github.com/KevinMeneses/nube-teclado</link></metadata>

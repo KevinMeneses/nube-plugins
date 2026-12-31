@@ -1,6 +1,6 @@
 # Nube plugins
 
-Nineteen free audio plugins for [REAPER](https://www.reaper.fm) (JSFX, macOS / Windows / Linux): a synthesizer, a sampler, a pitch
+Twenty free audio plugins for [REAPER](https://www.reaper.fm) (JSFX, macOS / Windows / Linux): a synthesizer, a sampler, a pitch
 corrector, a full mixing and mastering chain, a master meter, a frequency-clash analyzer and a lo-fi / old-radio effect, plus Nube Teclado, an action to play the selected track
 from the computer keyboard. Built with [Claude Code](https://claude.com/claude-code) for my own songs.
 
@@ -27,6 +27,7 @@ from the computer keyboard. Built with [Claude Code](https://claude.com/claude-c
 | [Nube Meter](https://github.com/KevinMeneses/nube-meter) | Master meter: LUFS, true peak, PLR, stereo image, bands vs a reference track, limiting warnings |
 | [Nube Clash](https://github.com/KevinMeneses/nube-clash) | Frequency-clash analyzer: where the mix is crowded (mud, harshness, low end, resonances, wide bass) and, with the included action, which tracks clash, how often and what to try |
 | [Nube Lofi](https://github.com/KevinMeneses/nube-lofi) | Lo-fi / old radio: telephone, cassette, vinyl and old samplers in one chain (band-pass with nasal bump, saturation, bits, sample-rate reduction, static, flutter and slow wow, vinyl crackle), an Amount knob to drift into the radio, and an automatable tape stop |
+| [Nube Fase](https://github.com/KevinMeneses/nube-fase) | Phase tool: rotate phase with up to 4 all-pass points without changing the frequency balance, map and search of the rotation that gains most headroom, check a track against another (kick and 808) and what is lost in mono |
 | [Nube Teclado](https://github.com/KevinMeneses/nube-teclado) | Action (ReaScript, not a JSFX): play the selected track's instrument with the computer keyboard, no Virtual MIDI Keyboard window; one shortcut turns it on and off and gives the track back as it was. Needs [js_ReaScriptAPI](https://forum.cockos.com/showthread.php?t=212174) |
 
 ## Install
@@ -49,7 +50,7 @@ feature is checked by rendering test cases inside REAPER and comparing them with
 bilinear transform, tuning to ±0.01 Hz, envelope times, FM sidebands against Bessel functions, echo positions to the
 sample, reverb RT60, loudness against BS.1770, gate hysteresis on a slow ramp, pitch correction to ±0.1 cent and formants by LPC,
 mono compatibility of the stereo widener, clipper curves with 4x oversampling and transient shaping that doesn't depend on level.
-About 900 renders and 1,000+ automated checks across the nineteen, plus mouse-driven UI tests. Each repo has its tests
+About 900 renders and 1,000+ automated checks across the twenty, plus mouse-driven UI tests. Each repo has its tests
 under `tests/`.
 
 ## License
@@ -60,7 +61,7 @@ GPL-3.0-or-later. `make_index.py` regenerates `index.xml` from the plugin repos 
 
 ## Español
 
-Diecinueve plugins gratis para REAPER: un sintetizador, un sampler, un afinador automático (autotune) y una cadena de mezcla completa (gate, EQ, compresor, reverb, delay,
+Veinte plugins gratis para REAPER: un sintetizador, un sampler, un afinador automático (autotune) y una cadena de mezcla completa (gate, EQ, compresor, reverb, delay,
 de-esser, ancho estéreo, EQ dinámico, estabilizador de resonancias, saturador, transient shaper, clipper y limitador) un medidor de master, un analizador de choques de frecuencias (qué pistas se pisan) y un efecto lo-fi / radio vieja (teléfono, cassette, vinilo, frenar cinta), hechos con Claude Code para mis canciones. Además, **Nube Teclado**: una acción para tocar el track seleccionado con el teclado de la computadora, sin la ventana del teclado virtual (necesita la extensión js_ReaScriptAPI; si falta, la primera vez que lo prendes la consigue y pide reiniciar REAPER). Se instalan con ReaPack pegando la URL de arriba en
 **Extensions → ReaPack → Import repositories…**. Cada plugin se verifica renderizando casos de prueba dentro de REAPER
 y comparándolos con la teoría.
