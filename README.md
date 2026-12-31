@@ -1,6 +1,6 @@
 # Nube plugins
 
-Nineteen free audio plugins for [REAPER](https://www.reaper.fm) (JSFX, macOS / Windows / Linux): a synthesizer, a sampler, a pitch
+Twenty free audio plugins for [REAPER](https://www.reaper.fm) (JSFX, macOS / Windows / Linux): a synthesizer, a sampler, a pitch
 corrector, a full mixing and mastering chain, a master meter, a frequency-clash analyzer and a lo-fi / old-radio effect, plus Nube Teclado, an action to play the selected track
 from the computer keyboard. Built with [Claude Code](https://claude.com/claude-code) for my own songs.
 
@@ -61,7 +61,7 @@ GPL-3.0-or-later. `make_index.py` regenerates `index.xml` from the plugin repos 
 
 ## Español
 
-Diecinueve plugins gratis para REAPER: un sintetizador, un sampler, un afinador automático (autotune) y una cadena de mezcla completa (gate, EQ, compresor, reverb, delay,
+Veinte plugins gratis para REAPER: un sintetizador, un sampler, un afinador automático (autotune) y una cadena de mezcla completa (gate, EQ, compresor, reverb, delay,
 de-esser, ancho estéreo, EQ dinámico, estabilizador de resonancias, saturador, transient shaper, clipper y limitador) un medidor de master, un analizador de choques de frecuencias (qué pistas se pisan) y un efecto lo-fi / radio vieja (teléfono, cassette, vinilo, frenar cinta), hechos con Claude Code para mis canciones. Además, **Nube Teclado**: una acción para tocar el track seleccionado con el teclado de la computadora, sin la ventana del teclado virtual (necesita la extensión js_ReaScriptAPI; si falta, la primera vez que lo prendes la consigue y pide reiniciar REAPER). Se instalan con ReaPack pegando la URL de arriba en
 **Extensions → ReaPack → Import repositories…**. Cada plugin se verifica renderizando casos de prueba dentro de REAPER
 y comparándolos con la teoría.
