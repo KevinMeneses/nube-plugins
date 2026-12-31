@@ -16,7 +16,7 @@ P = [("NubeEQ", "nube-eq", "Parametric EQ, 16 bands, M/S, dynamic"), ("NubeComp"
      ("NubeSatura", "nube-satura", "Multiband saturation (1-4 bands), mid/side with separate settings per band: tape, tube, hard, overdrive, fuzz, foldback, sub harmonics, oversampling, 27 presets"),
      ("NubeTransient", "nube-transient", "Transient shaper, attack and sustain +/-, level-independent, lookahead, per band"),
      ("NubeMeter", "nube-meter", "Master meter, LUFS, true peak, PLR, stereo, bands vs reference"),
-     ("NubeClash", "nube-clash", "Frequency-clash analyzer: where the mix is crowded and which tracks clash (action included)"),
+     ("NubeClash", "nube-clash", "Frequency-clash analyzer: where the mix is crowded, which tracks clash and which cancel each other (action included)"),
      ("NubeLofi", "nube-lofi", "Lo-fi / old radio: band, saturation, bits, wow and flutter, vinyl crackle, tape stop"),
      ("NubeFase", "nube-fase", "Phase rotation with all-pass points: before / after peaks, map and search of the best rotation, phase against another track, mono loss")]
 # scripts extra que van en el mismo paquete (ReaPack los instala en Scripts y los registra como acción)
