@@ -139,11 +139,11 @@
     </reapack>
   </category>
   <category name="Nube Clash">
-    <reapack name="nube_clash.jsfx" type="effect" desc="Nube Clash - Frequency-clash analyzer: where the mix is crowded and which tracks clash (action included)">
+    <reapack name="nube_clash.jsfx" type="effect" desc="Nube Clash - Frequency-clash analyzer: where the mix is crowded, which tracks clash and which cancel each other (action included)">
       <metadata><link rel="website">https://github.com/KevinMeneses/nube-clash</link></metadata>
-      <version name="1.0.0" author="Kev Meneses" time="2026-12-06T15:04:12Z">
-        <source>https://github.com/KevinMeneses/nube-clash/raw/32acc4c4eb407cf475d669f9844942f80c0d83ae/nube_clash.jsfx</source>
-        <source type="script" main="main">https://github.com/KevinMeneses/nube-clash/raw/32acc4c4eb407cf475d669f9844942f80c0d83ae/Nube%20Clash%20-%20Quien.lua</source>
+      <version name="1.1.0" author="Kev Meneses" time="2026-12-31T23:51:59Z">
+        <source>https://github.com/KevinMeneses/nube-clash/raw/5dbe2512567166dab753d0e7962b3792243f4700/nube_clash.jsfx</source>
+        <source type="script" main="main">https://github.com/KevinMeneses/nube-clash/raw/5dbe2512567166dab753d0e7962b3792243f4700/Nube%20Clash%20-%20Quien.lua</source>
       </version>
     </reapack>
   </category>
