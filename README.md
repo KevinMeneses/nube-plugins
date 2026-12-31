@@ -50,7 +50,7 @@ feature is checked by rendering test cases inside REAPER and comparing them with
 bilinear transform, tuning to ±0.01 Hz, envelope times, FM sidebands against Bessel functions, echo positions to the
 sample, reverb RT60, loudness against BS.1770, gate hysteresis on a slow ramp, pitch correction to ±0.1 cent and formants by LPC,
 mono compatibility of the stereo widener, clipper curves with 4x oversampling and transient shaping that doesn't depend on level.
-About 900 renders and 1,000+ automated checks across the nineteen, plus mouse-driven UI tests. Each repo has its tests
+About 900 renders and 1,000+ automated checks across the twenty, plus mouse-driven UI tests. Each repo has its tests
 under `tests/`.
 
 ## License
