@@ -21,7 +21,7 @@ from the computer keyboard. Built with [Claude Code](https://claude.com/claude-c
 | [Nube Width](https://github.com/KevinMeneses/nube-width) | Mono-safe stereo width (M/S): synthetic side, mono bass, a pocket for the vocal, correlation meter |
 | [Nube Duck](https://github.com/KevinMeneses/nube-duck) | Sidechain dynamic EQ: the beat makes room for the vocal only where they collide |
 | [Nube Resonance](https://github.com/KevinMeneses/nube-resonance) | Dynamic resonance suppressor: finds harsh, ringing frequencies (vocal harshness, whistling pads, snare ring, booming 808 notes) and turns them down only while they stick out; M/S, delta listen, low-latency mode |
-| [Nube Clip](https://github.com/KevinMeneses/nube-clip) | Soft clipper before the limiter: ceiling, knee, 4x oversampling, bass-only mode, phase rotation |
+| [Nube Clip](https://github.com/KevinMeneses/nube-clip) | Soft clipper before the limiter: ceiling, knee, 4x oversampling, bass-only mode. Version 2 leaves phase rotation to Nube Fase; 1.0 stays available for old projects |
 | [Nube Satura](https://github.com/KevinMeneses/nube-satura) | Multiband saturation (1 to 4 bands), Mid/Side with separate settings for center and sides in every band: tape, tube, hard, overdrive, fuzz, foldback; sub harmonics, 4x/8x oversampling, 27 presets |
 | [Nube Transient](https://github.com/KevinMeneses/nube-transient) | Transient shaper: attack and sustain +/-, level-independent, lookahead, per band |
 | [Nube Meter](https://github.com/KevinMeneses/nube-meter) | Master meter: LUFS, true peak, PLR, stereo image, bands vs a reference track, limiting warnings |

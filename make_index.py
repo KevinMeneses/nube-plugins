@@ -19,6 +19,10 @@ P = [("NubeEQ", "nube-eq", "Parametric EQ, 16 bands, M/S, dynamic"), ("NubeComp"
      ("NubeClash", "nube-clash", "Frequency-clash analyzer: where the mix is crowded, which tracks clash and which cancel each other (action included)"),
      ("NubeLofi", "nube-lofi", "Lo-fi / old radio: band, saturation, bits, wow and flutter, vinyl crackle, tape stop"),
      ("NubeFase", "nube-fase", "Phase rotation with all-pass points: before / after peaks, map and search of the best rotation, phase against another track, mono loss")]
+# segundas versiones que conviven con la primera en el mismo repo: carpeta, repo, archivo, nombre, descripcion
+P2 = [("NubeClip", "nube-clip", "nube_clip_2.jsfx", "Nube Clip 2", "Soft clipper before the limiter, ceiling, knee, 4x oversampling, bass-only mode (phase rotation moved to Nube Fase)")]
+# versiones que ya no cambian: se quedan en su commit aunque el repo avance
+FIJO = {"nube_clip.jsfx": "103acbb4364c02c61d512f67d0475d8520ef4dfd"}
 # scripts extra que van en el mismo paquete (ReaPack los instala en Scripts y los registra como acción)
 EXTRA = {"NubeTune": ["Nube Tune - ayudante.lua"], "NubeSampler": ["Nube Sampler - ayudante.lua"], "NubeClash": ["Nube Clash - Quien.lua"]}
 now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -27,12 +31,17 @@ _old = (pathlib.Path(__file__).parent / "index.xml")
 _old = _old.read_text() if _old.exists() else ""
 OLDT = dict((src, t) for t, src in re.findall(r'time="([^"]+)">\s*<source>([^<]+)</source>', _old))
 cats = []
+LISTA = []
 for d, repo, desc in P:
+    LISTA.append((d, repo, None, "Nube " + d[4:].replace("DeEss", "De-Ess"), desc))
+    LISTA += [x for x in P2 if x[0] == d]
+for d, repo, fname, name, desc in LISTA:
     sha = subprocess.check_output(["git", "-C", str(M / d), "rev-parse", "HEAD"], text=True).strip()
-    f = next((M / d).glob("*.jsfx")); ver = re.search(r"^//version: (\S+)", f.read_text(), re.M).group(1)
+    otras = [x[2] for x in P2 if x[0] == d]
+    f = M / d / fname if fname else next(x for x in (M / d).glob("*.jsfx") if x.name not in otras)
+    sha = FIJO.get(f.name, sha); ver = re.search(r"^//version: (\S+)", f.read_text(), re.M).group(1)
     src = f"https://github.com/KevinMeneses/{repo}/raw/{sha}/{f.name}"
-    extra = "".join(f'\n        <source type="script" main="main">https://github.com/KevinMeneses/{repo}/raw/{sha}/{urllib.parse.quote(x)}</source>' for x in EXTRA.get(d, []))
-    name = "Nube " + d[4:].replace("DeEss", "De-Ess")
+    extra = "".join(f'\n        <source type="script" main="main">https://github.com/KevinMeneses/{repo}/raw/{sha}/{urllib.parse.quote(x)}</source>' for x in EXTRA.get(d, []) if not fname)
     cats.append(f'''  <category name="{name}">
     <reapack name="{f.name}" type="effect" desc="{name} - {desc}">
       <metadata><link rel="website">https://github.com/KevinMeneses/{repo}</link></metadata>
