@@ -114,6 +114,14 @@
       </version>
     </reapack>
   </category>
+  <category name="Nube Clip 2">
+    <reapack name="nube_clip_2.jsfx" type="effect" desc="Nube Clip 2 - Soft clipper before the limiter, ceiling, knee, 4x oversampling, bass-only mode (phase rotation moved to Nube Fase)">
+      <metadata><link rel="website">https://github.com/KevinMeneses/nube-clip</link></metadata>
+      <version name="2.0.0" author="Kev Meneses" time="2027-01-01T00:43:20Z">
+        <source>https://github.com/KevinMeneses/nube-clip/raw/2e4b7c5599b0ac503bb0736ae355df16b49bb392/nube_clip_2.jsfx</source>
+      </version>
+    </reapack>
+  </category>
   <category name="Nube Satura">
     <reapack name="nube_satura.jsfx" type="effect" desc="Nube Satura - Multiband saturation (1-4 bands), mid/side with separate settings per band: tape, tube, hard, overdrive, fuzz, foldback, sub harmonics, oversampling, 27 presets">
       <metadata><link rel="website">https://github.com/KevinMeneses/nube-satura</link></metadata>
