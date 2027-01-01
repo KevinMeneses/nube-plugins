@@ -83,10 +83,10 @@
     </reapack>
   </category>
   <category name="Nube Width">
-    <reapack name="nube_width.jsfx" type="effect" desc="Nube Width - Mono-safe M/S stereo width, width per band (4 bands), synthetic side, mono bass, vocal pocket">
+    <reapack name="nube_width.jsfx" type="effect" desc="Nube Width - Mono-safe M/S stereo width, width per band (4 bands), width limiter, synthetic side, mono bass, vocal pocket">
       <metadata><link rel="website">https://github.com/KevinMeneses/nube-width</link></metadata>
-      <version name="1.1.0" author="Kev Meneses" time="2027-01-01T06:38:23Z">
-        <source>https://github.com/KevinMeneses/nube-width/raw/8abf191d308b4fdc4190bb2043562ce9afb2a17c/nube_width.jsfx</source>
+      <version name="1.2.0" author="Kev Meneses" time="2027-01-01T21:08:42Z">
+        <source>https://github.com/KevinMeneses/nube-width/raw/187e04c6e0396bc0253dd5a11f72e6f5d4d3f831/nube_width.jsfx</source>
       </version>
     </reapack>
   </category>
